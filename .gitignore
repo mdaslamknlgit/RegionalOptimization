@@ -1,0 +1,83 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+# From .NET Core 3.0 you can use the command: `dotnet new gitignore` to generate a customizable .gitignore file
+
+# .github
+.github/
+
+# Visual Studio
+.vs/
+.vs
+
+# Visual Studio cache files
+# files ending in .cache can be ignored
+*.[Cc]ache
+# but keep track of directories ending in .cache
+!*.[Cc]ache/
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Visual Studio
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build output
+bin/
+obj/
+Debug/
+Release/
+TestResults/
+*.exe
+*.pdb
+*.dll
+*.log
+*.tlog
+*.tmp
+*.cache
+
+# Packages
+*.nupkg
+*.pck
+packages/
+*.lock.json
+.project.assets.json
+
+# Other
+*.cache
+*.tmp
+*.log
+*.bak
+*.userprefs
+*.bak.*
+*~
+
+
+###-- 
+/Mpc.Helios.ForecastDemand/.vs/
+/Mpc.Helios.ForecastDemand/Mpc.Helios.ForecastDemand.DAL/obj/Debug/net6.0
+/Mpc.Helios.ForecastDemand/Mpc.Helios.ForecastDemand.Model/obj/Debug/net6.0
+/Mpc.Helios.ForecastDemand/Mpc.Helios.ForecastDemand.Service/obj/Debug/net6.0
+/Mpc.Helios.ForecastDemand/Mpc.Helios.ForecastDemand.Service/obj
+/Mpc.Helios.ForecastDemand/Mpc.Helios.ForecastDemand.Service.Test/obj
+/Mpc.Helios.ForecastDemand/Mpc.Helios.ForecastDemand.Model/obj
+/Mpc.Helios.ForecastDemand/Mpc.Helios.ForecastDemand.DAL/obj
+/Mpc.Helios.ForecastDemand/Mpc.Helios.ForecastDemand.Service.Test/bin/Release/net6.0
+/Mpc.Helios.ForecastDemand/.vs/Mpc.Helios.ForecastDemand/
+/Mpc.Helios.ForecastDemand/Mpc.Helios.ForecastDemand.DAL/bin/Debug/net6.0
+/Mpc.Helios.ForecastDemand/Mpc.Helios.ForecastDemand.Model/bin/Debug/net6.0
+/Mpc.Helios.ForecastDemand/Mpc.Helios.ForecastDemand.Service/bin/Debug/net6.0
+/Mpc.Helios.ForecastDemand/Mpc.Helios.ForecastDemand.Service.Test/bin/Debug/net6.0/cs
+/Mpc.Helios.ForecastDemand/Mpc.Helios.ForecastDemand.Service.Test/bin/Debug/net6.0/de
+/Mpc.Helios.ForecastDemand/Mpc.Helios.ForecastDemand.Service.Test/bin
+/Mpc.Helios.ForecastDemand/Mpc.Helios.SCRequestResponse.Schema/bin/Debug/net6.0
+/Mpc.Helios.ForecastDemand/Mpc.Helios.SCRequestResponse.Schema/obj/Debug
+/Mpc.Helios.ForecastDemand/Mpc.Helios.SCRequestResponse.Schema/obj/
+/Mpc.Helios.ForecastDemand/Mpc.Helios.ForecastDemand.DAL/SqlQueries.Designer.cs
+/Mpc.Helios.ForecastDemand/Mpc.Helios.ForecastDemand.Service.Test/bin/Debug/net6.0/CoverletSourceRootsMapping
+/Mpc.Helios.PlanningAndSchedulingInputs/BenchMark/BenchmarkDotNet.Artifacts/results
